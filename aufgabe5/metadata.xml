@@ -23,7 +23,7 @@
      <answer
         > First, the presentations quickly moved from syntax to modelling, since everyone brought a different scenario.
             Second, it was easier to judge whether a query was correct than whether its output was readable.
-            Third, the ten minutes per student were again too short for questions.
+            Third, the most useful part for me was the comparison with SQL: once we mapped FLWOR to SELECT, FROM, WHERE and ORDER BY, the queries were much easier to explain.
       </answer>
       <question
         >Do you feel that your feedback to the fellow students was helpful for (i) improving their solutions, (ii) for improving your own understanding of the technical concepts, and (iii) for improving your own solutions?</question>
