@@ -1,0 +1,46 @@
+<submission exercise-sheet="6">
+  <!-- select the proper exercise sheet number: from 1 to 8  -->
+  <discussion date="2026-11-24" slot="1">
+    <!-- select the date of the session for the work in groups  -->
+    <!-- select the discussion slot of the day: must be 1 or 2  -->
+    <main-student student-id="12419966" />
+    <!-- add your student ID; you are the main student  -->
+    <other-student student-id="12615509" />
+    <!-- add the student IDs of the colleagues with whom you had the discussion  -->
+  </discussion>
+  <individual-reflection>
+      <question
+        >What are 3 key takeaway technical concepts that you became familiar with when performing the above tasks?
+        </question>
+      <answer
+        >1. That SAX has no tree: the handler only gets events, so I needed my own element stack to know which field the current text belongs to.
+            2. That characters can arrive in several characters() calls, so text has to be buffered and used in endElement().
+            3. That aggregates have to be accumulated in maps while parsing, and that course to curriculum references have to be resolved after the parse.
+        </answer>
+      <question
+        >What are 3 key observations and experiences from your work in groups?</question>
+     <answer
+        > First, our group had only two students, so the round was closer to a code walkthrough than to a set of presentations.
+            Second, Java setup and compiling were harder for both of us than SAX itself.
+            Third, comparing a generic handler with a schema-aware one showed the tradeoff between not losing information and readable HTML.
+      </answer>
+      <question
+        >Do you feel that your feedback to the fellow students was helpful for (i) improving their solutions, (ii) for improving your own understanding of the technical concepts, and (iii) for improving your own solutions?</question>
+      <answer
+        >Yes, mostly for understanding. Discussing why the handler needs a path stack to tell a course title from a curriculum title made the model clear to both of us. The feedback on my program was mainly about readability, since the logic itself was accepted.
+        </answer><question
+        >Did you improve your solution after the student discussion? If “yes”, then how? If “no”,then why not?</question>
+      <answer
+        >Yes. I added comments to both handlers so the stack and the text assignment are easier to follow. I left the DTD unchanged, because the generic output already keeps every element and attribute.
+        </answer>
+      <question
+        >Can you relate the topics covered here with your previous experience in other lectures or other topics in Computer Science that you are familiar with?</question>
+      <answer
+        >Yes. Callback parsing resembles event handlers in user interfaces, where code reacts to events instead of reading a structure. The missing tree was new, because in the XPath and XQuery sheets I always queried a whole document and now had to rebuild the relations during parsing.
+      </answer>
+      <question
+        >What do you think can be done in order to help the learning process in the remaining part of the course?</question>
+      <answer>
+          A minimal Java skeleton with a build command would remove setup friction, and a longer code walkthrough would help, since two programs in ten minutes is tight.
+  </answer></individual-reflection>
+</submission>

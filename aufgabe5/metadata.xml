@@ -1,0 +1,47 @@
+<submission exercise-sheet="5">
+  <!-- select the proper exercise sheet number: from 1 to 8  -->
+  <discussion date="2026-11-17" slot="1">
+    <!-- select the date of the session for the work in groups  -->
+    <!-- select the discussion slot of the day: must be 1 or 2  -->
+    <main-student student-id="12419966" />
+    <!-- add your student ID; you are the main student  -->
+    <other-student student-id="12418028" />
+    <other-student student-id="12416322" />
+    <!-- add the student IDs of the colleagues with whom you had the discussion  -->
+  </discussion>
+  <individual-reflection>
+      <question
+        >What are 3 key takeaway technical concepts that you became familiar with when performing the above tasks?
+        </question>
+      <answer
+        >1. That the FLWOR clauses work together: I bound the average rating with "let" and sorted by it with "order by" instead of repeating the aggregate in a predicate.
+            2. That quantified expressions (some, every) can check a condition over all evaluations of a course, for example one five star rating and no rating below three.
+            3. That a join between two documents is a nested "for" with an equality test on courseRef and number, and that element and attribute names can be computed from the input.
+        </answer>
+      <question
+        >What are 3 key observations and experiences from your work in groups?</question>
+     <answer
+        > First, the presentations quickly moved from syntax to modelling, since everyone brought a different scenario.
+            Second, it was easier to judge whether a query was correct than whether its output was readable.
+            Third, the ten minutes per student were again too short for questions.
+      </answer>
+      <question
+        >Do you feel that your feedback to the fellow students was helpful for (i) improving their solutions, (ii) for improving your own understanding of the technical concepts, and (iii) for improving your own solutions?</question>
+      <answer
+        >Partly. My comments were mostly about naming and output structure, since the queries worked. Explaining my join helped me see that it could be flattened into one predicate. The feedback on my own output, that it was not descriptive enough, was the most useful part.
+        </answer><question
+        >Did you improve your solution after the student discussion? If “yes”, then how? If “no”,then why not?</question>
+      <answer
+        >Yes. I regenerated the task 2 output with more meaningful generated names and added a short purpose comment to every query.
+        </answer>
+      <question
+        >Can you relate the topics covered here with your previous experience in other lectures or other topics in Computer Science that you are familiar with?</question>
+      <answer
+        >Yes, XQuery is close to SQL from other courses, since "for", "where" and "order by" map to "from", "where" and "order by". The constructors are similar to XSLT without templates, and every query relies on the XPath from exercise 3.
+      </answer>
+      <question
+        >What do you think can be done in order to help the learning process in the remaining part of the course?</question>
+      <answer>
+          A short agenda per presentation (input, query, output, challenge) would make the rounds comparable, and the time limit should be enforced.
+  </answer></individual-reflection>
+</submission>
