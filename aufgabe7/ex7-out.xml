@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<tuwien-catalogue>
+    <courseCatalogue semester="2026W">
+        <course assessmentWeightSum="1.00" assessments="2" curricula="1" language="de" lecturers="1" number="192.134">
+            <title>Grundzüge digitaler Systeme</title>
+            <kind>VU</kind>
+            <weeklyHours>4.0</weeklyHours>
+            <ects>6.0</ects>
+            <deliveryMode>in-person</deliveryMode>
+            <lecturers>
+                <lecturer id="l1">
+                    <name>Anna Berger</name>
+                    <email>anna.berger@tuwien.ac.at</email>
+                </lecturer>
+            </lecturers>
+            <assessments>
+                <assessment type="written" weight="0.4"/>
+                <assessment type="project" weight="0.6"/>
+            </assessments>
+        </course>
+        <course assessmentWeightSum="1.00" assessments="2" curricula="1" language="de" lecturers="1" number="192.041">
+            <title>Semistrukturierte Daten</title>
+            <kind>VU</kind>
+            <weeklyHours>4.0</weeklyHours>
+            <ects>6.0</ects>
+            <deliveryMode>in-person</deliveryMode>
+            <lecturers>
+                <lecturer id="l3">
+                    <name>Sophie Novak</name>
+                    <email>sophie.novak@tuwien.ac.at</email>
+                </lecturer>
+            </lecturers>
+            <assessments>
+                <assessment type="written" weight="0.4"/>
+                <assessment type="project" weight="0.6"/>
+            </assessments>
+        </course>
+        <course assessmentWeightSum="1.00" assessments="2" curricula="1" language="de" lecturers="1" number="186.813">
+            <title>Algorithmen und Datenstrukturen</title>
+            <kind>VU</kind>
+            <weeklyHours>4.0</weeklyHours>
+            <ects>6.0</ects>
+            <deliveryMode>in-person</deliveryMode>
+            <lecturers>
+                <lecturer id="l2">
+                    <name>Thomas Reiter</name>
+                    <email>thomas.reiter@tuwien.ac.at</email>
+                </lecturer>
+            </lecturers>
+            <assessments>
+                <assessment type="written" weight="0.5"/>
+                <assessment type="oral" weight="0.5"/>
+            </assessments>
+        </course>
+        <course assessmentWeightSum="1.00" assessments="2" curricula="2" language="en" lecturers="1" number="192.052">
+            <title>Datenbanksysteme</title>
+            <kind>VU</kind>
+            <weeklyHours>3.0</weeklyHours>
+            <ects>4.5</ects>
+            <deliveryMode>in-person</deliveryMode>
+            <lecturers>
+                <lecturer id="l4">
+                    <name>Miriam Steiner</name>
+                    <email>miriam.steiner@tuwien.ac.at</email>
+                </lecturer>
+            </lecturers>
+            <assessments>
+                <assessment type="written" weight="0.7"/>
+                <assessment type="project" weight="0.3"/>
+            </assessments>
+        </course>
+        <course assessmentWeightSum="1.00" assessments="1" curricula="2" language="de" lecturers="2" number="192.067">
+            <title>Web Engineering</title>
+            <kind>UE</kind>
+            <weeklyHours>2.0</weeklyHours>
+            <ects>3.0</ects>
+            <deliveryMode>hybrid</deliveryMode>
+            <lecturers>
+                <lecturer id="l3">
+                    <name>Sophie Novak</name>
+                    <email>sophie.novak@tuwien.ac.at</email>
+                </lecturer>
+                <lecturer id="l4">
+                    <name>Miriam Steiner</name>
+                    <email>miriam.steiner@tuwien.ac.at</email>
+                </lecturer>
+            </lecturers>
+            <assessments>
+                <assessment type="project" weight="1.0"/>
+            </assessments>
+        </course>
+        <course assessmentWeightSum="1.00" assessments="1" curricula="1" language="en" lecturers="1" number="192.078">
+            <title>Machine Learning</title>
+            <kind>VO</kind>
+            <weeklyHours>2.0</weeklyHours>
+            <ects>3.0</ects>
+            <deliveryMode>online</deliveryMode>
+            <lecturers>
+                <lecturer id="l5">
+                    <name>Lukas Wagner</name>
+                    <email>lukas.wagner@tuwien.ac.at</email>
+                </lecturer>
+            </lecturers>
+            <assessments>
+                <assessment type="written" weight="1.0"/>
+            </assessments>
+        </course>
+        <course assessmentWeightSum="1.00" assessments="2" curricula="1" language="de" lecturers="1" number="192.089">
+            <title>Software Engineering Projekt</title>
+            <kind>PJ</kind>
+            <weeklyHours>6.0</weeklyHours>
+            <ects>9.0</ects>
+            <deliveryMode>in-person</deliveryMode>
+            <lecturers>
+                <lecturer id="l2">
+                    <name>Thomas Reiter</name>
+                    <email>thomas.reiter@tuwien.ac.at</email>
+                </lecturer>
+            </lecturers>
+            <assessments>
+                <assessment type="project" weight="0.8"/>
+                <assessment type="presentation" weight="0.2"/>
+            </assessments>
+        </course>
+        <course assessmentWeightSum="1.00" assessments="2" curricula="1" language="en" lecturers="2" number="192.095">
+            <title>IT Security</title>
+            <kind>VU</kind>
+            <weeklyHours>3.0</weeklyHours>
+            <ects>4.5</ects>
+            <deliveryMode>hybrid</deliveryMode>
+            <lecturers>
+                <lecturer id="l1">
+                    <name>Anna Berger</name>
+                    <email>anna.berger@tuwien.ac.at</email>
+                </lecturer>
+                <lecturer id="l5">
+                    <name>Lukas Wagner</name>
+                    <email>lukas.wagner@tuwien.ac.at</email>
+                </lecturer>
+            </lecturers>
+            <assessments>
+                <assessment type="written" weight="0.6"/>
+                <assessment type="project" weight="0.4"/>
+            </assessments>
+        </course>
+    </courseCatalogue>
+    <curricula>
+        <curriculum courseRefs="4" degree="bachelor" distinctCourses="4" moduleEcts="25.50" moduleEctsShare="14.17%" modules="4" studyCode="UE 033 521" validFrom="2026-10-01">
+            <title>Informatik</title>
+            <durationSemesters>6</durationSemesters>
+            <totalEcts>180</totalEcts>
+            <examinationSubject id="sub-cs">
+                <title>Computersysteme</title>
+                <module category="compulsory">
+                    <title>Grundzüge digitaler Systeme</title>
+                    <ects>6.0</ects>
+                    <courseRef number="192.134"/>
+                </module>
+                <module category="compulsory">
+                    <title>Algorithmen und Datenstrukturen</title>
+                    <ects>6.0</ects>
+                    <courseRef number="186.813"/>
+                </module>
+            </examinationSubject>
+            <examinationSubject id="sub-se">
+                <title>Software Engineering</title>
+                <module category="compulsory">
+                    <title>Software Engineering Projekt</title>
+                    <ects>9.0</ects>
+                    <courseRef number="192.089"/>
+                </module>
+                <module category="elective">
+                    <title>Datenbanksysteme</title>
+                    <ects>4.5</ects>
+                    <courseRef number="192.052"/>
+                </module>
+            </examinationSubject>
+        </curriculum>
+        <curriculum courseRefs="3" degree="bachelor" distinctCourses="3" moduleEcts="13.50" moduleEctsShare="7.50%" modules="3" studyCode="UE 033 534" validFrom="2026-10-01">
+            <title>Wirtschaftsinformatik</title>
+            <durationSemesters>6</durationSemesters>
+            <totalEcts>180</totalEcts>
+            <examinationSubject id="sub-winf-ai">
+                <title>Angewandte Informatik</title>
+                <module category="compulsory">
+                    <title>Semistrukturierte Daten</title>
+                    <ects>6.0</ects>
+                    <courseRef number="192.041"/>
+                </module>
+                <module category="compulsory">
+                    <title>Datenbanksysteme</title>
+                    <ects>4.5</ects>
+                    <courseRef number="192.052"/>
+                </module>
+                <module category="elective">
+                    <title>Web Engineering</title>
+                    <ects>3.0</ects>
+                    <courseRef number="192.067"/>
+                </module>
+            </examinationSubject>
+        </curriculum>
+        <curriculum courseRefs="3" degree="master" distinctCourses="3" moduleEcts="10.50" moduleEctsShare="8.75%" modules="3" studyCode="UE 066 645" validFrom="2026-10-01">
+            <title>Data Science</title>
+            <durationSemesters>4</durationSemesters>
+            <totalEcts>120</totalEcts>
+            <examinationSubject id="sub-ds">
+                <title>Data Science</title>
+                <module category="compulsory">
+                    <title>Machine Learning</title>
+                    <ects>3.0</ects>
+                    <courseRef number="192.078"/>
+                </module>
+                <module category="elective">
+                    <title>IT Security</title>
+                    <ects>4.5</ects>
+                    <courseRef number="192.095"/>
+                </module>
+                <module category="elective">
+                    <title>Web Engineering</title>
+                    <ects>3.0</ects>
+                    <courseRef number="192.067"/>
+                </module>
+            </examinationSubject>
+        </curriculum>
+    </curricula>
+    <statistics averageEctsPerCourse="5.25" courses="8" curricula="3" ects="42.00" weeklyHours="28.00">
+        <kind courses="5" ects="27.00" name="VU"/>
+        <kind courses="1" ects="3.00" name="UE"/>
+        <kind courses="1" ects="3.00" name="VO"/>
+        <kind courses="1" ects="9.00" name="PJ"/>
+    </statistics>
+</tuwien-catalogue>
