@@ -1,0 +1,39 @@
+<submission exercise-sheet="8">
+  <discussion date="2027-01-07" slot="1">
+    <main-student student-id="12419966" />
+    <other-student student-id="12615509" />
+  </discussion>
+  <individual-reflection>
+      <question
+        >What are 3 key takeaway technical concepts that you became familiar with when performing the above tasks?
+        </question>
+      <answer
+        >1. A property graph stores structure in nodes and typed relationships, while attributes live as properties on both.
+            2. Cypher patterns describe paths directly, so a multi-hop question is a single MATCH instead of nested XML joins.
+            3. Aggregation in Cypher works with WITH, count, sum and CASE, which makes per-group summaries concise.
+        </answer>
+      <question
+        >What are 3 key observations and experiences from your work in groups?</question>
+     <answer
+        >First, modelling the same course catalogue as XML and as a graph made the missing cross-references in XML obvious.
+            Second, we had to choose carefully what becomes a node and what becomes a relationship property.
+            Third, running and comparing five small queries was faster than building and validating another XML document.
+      </answer>
+      <question
+        >Do you feel that your feedback to the fellow students was helpful for (i) improving their solutions, (ii) for improving your own understanding of the technical concepts, and (iii) for improving your own solutions?</question>
+      <answer
+        >Yes. Asking why a colleague modelled modules as separate nodes pushed me to compare that choice with storing module data on REQUIRES relationships. The discussion clarified the tradeoff between reuse and query complexity, even though my own graph stayed compact.
+        </answer><question
+        >Did you improve your solution after the student discussion? If “yes”, then how? If “no”,then why not?</question>
+      <answer
+        >Yes. I added labels and property lists to the drawing legend and clarified the module ECTS as a relationship property, so the CREATE statement and the graph match directly.
+        </answer><question
+        >Can you relate the topics covered here with your previous experience in other lectures or other topics in Computer Science that you are familiar with?</question>
+      <answer
+        >Yes. The graph resembles foreign-key joins in relational databases, except relationships are followed directly without joining tables. It also relates to object graphs and RDF, where subjects and objects form connections, but here relationships can carry properties too.
+      </answer><question
+        >What do you think can be done in order to help the learning process in the remaining part of the course?</question>
+      <answer>
+          A short list of sample data sets and a minimal Cypher cheat sheet would make the graph modelling discussion quicker and leave more time for comparing the solutions.
+  </answer></individual-reflection>
+</submission>

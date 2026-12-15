@@ -1,0 +1,96 @@
+Exercise 8 - Property Graphs
+Scenario: TU Wien courses and curricula (student ID ending in 6)
+
+All queries were executed against the graph created by ex8-create.cypher
+(Neo4j Community 5.26.0, default database "neo4j").
+Task 1 check: WITH TRUE AS madeIt RETURN madeIt  ->  madeIt = TRUE
+
+========================================================================
+Query 1: Filtering with WHERE and ordering
+========================================================================
+Cypher:
+MATCH (c:Course)
+WHERE c.ects >= 6.0
+RETURN c.number AS number, c.title AS title, c.ects AS ects
+ORDER BY c.title;
+
+Description:
+Returns all courses worth at least 6 ECTS, sorted by title.
+
+Result:
+number, title, ects
+"186.813", "Algorithmen und Datenstrukturen", 6.0
+"192.134", "Grundzüge digitaler Systeme", 6.0
+"192.041", "Semistrukturierte Daten", 6.0
+
+========================================================================
+Query 2: Multi-hop pattern match
+========================================================================
+Cypher:
+MATCH (l:Lecturer)-[:TEACHES]->(c:Course)<-[:REQUIRES]-(cu:Curriculum {studyCode: 'UE 033 521'})
+RETURN DISTINCT l.name AS lecturer, c.title AS course
+ORDER BY lecturer, course;
+
+Description:
+Finds the lecturers who teach courses required by the "Informatik"
+curriculum, using a three-node pattern with two relationship types.
+
+Result:
+lecturer, course
+"Anna Berger", "Grundzüge digitaler Systeme"
+"Miriam Steiner", "Datenbanksysteme"
+"Thomas Reiter", "Algorithmen und Datenstrukturen"
+
+========================================================================
+Query 3: Aggregation per group
+========================================================================
+Cypher:
+MATCH (cu:Curriculum)-[r:REQUIRES]->(c:Course)
+RETURN cu.title AS curriculum, count(c) AS courses, sum(r.moduleEcts) AS moduleEcts
+ORDER BY curriculum;
+
+Description:
+For each curriculum, counts the required courses and sums the ECTS of
+their modules (stored as a relationship property).
+
+Result:
+curriculum, courses, moduleEcts
+"Informatik", 3, 16.5
+"Wirtschaftsinformatik", 3, 13.5
+
+========================================================================
+Query 4: WITH plus WHERE (HAVING-like filter)
+========================================================================
+Cypher:
+MATCH (cu:Curriculum)-[:REQUIRES]->(c:Course)
+WITH c, count(cu) AS curricula
+WHERE curricula > 1
+RETURN c.number AS number, c.title AS title, curricula
+ORDER BY number;
+
+Description:
+Uses WITH to aggregate per course and then keeps only courses that are
+required by more than one curriculum.
+
+Result:
+number, title, curricula
+"192.052", "Datenbanksysteme", 2
+
+========================================================================
+Query 5: Conditional aggregation with CASE
+========================================================================
+Cypher:
+MATCH (cu:Curriculum)-[r:REQUIRES]->(c:Course)
+RETURN cu.title AS curriculum,
+       sum(CASE WHEN r.category = 'compulsory' THEN r.moduleEcts ELSE 0 END) AS compulsoryEcts,
+       sum(CASE WHEN r.category = 'elective' THEN r.moduleEcts ELSE 0 END) AS electiveEcts
+ORDER BY curriculum;
+
+Description:
+Compares the total ECTS of compulsory and elective modules for each
+curriculum by using CASE inside an aggregate function.
+
+Result:
+curriculum, compulsoryEcts, electiveEcts
+"Informatik", 12.0, 4.5
+"Wirtschaftsinformatik", 10.5, 3.0
